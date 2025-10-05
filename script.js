@@ -1,4 +1,4 @@
-const apiKey = "817fd07864127c844dc9f955f5db91bd"
+const apiKey = "#"
         const apiUrl = "https://api.openweathermap.org/data/2.5/weather?units=metric&q="
 
         const searchBox = document.querySelector(".searchCity")
